@@ -5,7 +5,7 @@ const express = require('express')
 const app = express()
 // config Express.js
 app.use(express.json())
-app.set('port', 3000)
+//app.set('port', 3000)
 app.use ((req,res,next) => {
     res.setHeader('Access-Control-Allow-Origin', '*');
     res.setHeader("Access-Control-Allow-Credentials", "true");
@@ -91,5 +91,6 @@ app.post('/collection/:collectionName', (req, res, next) => {
 //viva
 const port = process.env.PORT ||3000
 app.listen(port)
+
 
 // hosting- render- processenv.port, package.json file(changes made to the script)
